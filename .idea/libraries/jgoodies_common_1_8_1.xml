@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="jgoodies-common-1.8.1">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../bbdd sql/jar/jgoodies-common-1.8.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../bbdd sql/jar/jgoodies-forms-1.8.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../bbdd sql/jar/LGoodDatePicker-10.3.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../bbdd sql/jar/mysql-connector-java-5.1.44-bin.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
