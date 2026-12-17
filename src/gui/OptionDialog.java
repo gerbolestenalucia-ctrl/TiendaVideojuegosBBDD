@@ -5,11 +5,11 @@ import java.awt.*;
 
 public class OptionDialog extends JDialog {
     private JPanel panel1;
-    private JTextField txtIP;
-    private JTextField txtUsuario;
-    private JPasswordField pfPass;
-    private JPasswordField pfAdmin;
-    private JButton btnOpcionesGuardar;
+    JTextField txtIP;
+    JTextField txtUsuario;
+    JPasswordField pfPass;
+    JPasswordField pfAdmin;
+    public JButton btnOpcionesGuardar;
     private Frame owner;
 
     public OptionDialog(Frame owner) {

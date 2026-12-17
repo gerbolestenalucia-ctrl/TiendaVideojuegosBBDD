@@ -10,6 +10,26 @@ public class Modelo {
     private Connection conexion;
 
     public Modelo() {
-        //getPropValues();
+        getPropValues();
+    }
+
+    public String getIp() {
+        return ip;
+    }
+
+    public String getUser() {
+        return user;
+    }
+
+    public String getPassword() {
+        return password;
+    }
+
+    public String getAdminPassword() {
+        return adminPassword;
+    }
+
+    void getPropValues() {
+
     }
 }
