@@ -2,6 +2,7 @@ package gui;
 
 import base.enums.Disponibilidad;
 import base.enums.GenerosVideojuegos;
+import base.enums.MetodoPago;
 import base.enums.Plataformas;
 import com.github.lgooddatepicker.components.DatePicker;
 import com.github.lgooddatepicker.components.DateTimePicker;
@@ -44,7 +45,6 @@ public class Vista extends JFrame {
     JTextField txtCantidad;
     JTextField txtTotal;
     DateTimePicker fechaVenta;
-    JTextField txtMetodoPago;
     JButton btnVentasAnadir;
     JButton btnVentasModificar;
     JButton btnVentasEliminar;
@@ -52,6 +52,9 @@ public class Vista extends JFrame {
 
     //busqueda
     JLabel etiquetaEstado;
+    private JComboBox comboVentaCliente;
+    private JComboBox comboVentaVideojuego;
+    private JComboBox comboMetodoPago;
 
     //default table model
     DefaultTableModel dtmVideojuegos;
@@ -143,6 +146,11 @@ public class Vista extends JFrame {
             comboPlataforma.addItem(constant.getValor());
         }
         comboPlataforma.setSelectedIndex(-1);
+
+        for (MetodoPago constant : MetodoPago.values()) {
+            comboMetodoPago.addItem(constant.getValor());
+        }
+        comboMetodoPago.setSelectedIndex(-1);
     }
 
     private void setTableModels() {
